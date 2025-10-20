@@ -1,0 +1,29 @@
+# Test files
+*.sh
+test/
+tests/
+*.test.js
+
+# Development files
+.git
+.gitignore
+.DS_Store
+*.log
+node_modules/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Package manager
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Misc
+.env
+.env.*
+
+
